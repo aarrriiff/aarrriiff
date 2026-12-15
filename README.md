@@ -1,4 +1,4 @@
-# Hi, I'm [Arif] 👋
+# Hi, I'm Arif 👋
 
 ## IT Technician | IT Support | Helpdesk
 
